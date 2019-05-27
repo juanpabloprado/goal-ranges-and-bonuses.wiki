@@ -8,3 +8,8 @@ If you want JIB to build against your local docker install and not push the imag
 ```bash
 ./mvnw compile com.google.cloud.tools:jib-maven-plugin:1.2.0:dockerBuild
 ```
+
+Start the new container (you can watch the logs with docker logs -f goal if you want):
+```bash
+docker run -d --name goal -p 8080:8080 juanpablo/goal-ranges-and-bonuses:jib
+```
